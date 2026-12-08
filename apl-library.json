@@ -1,0 +1,20 @@
+{
+  "name": "codex_apply_patch",
+  "package": "codex-apply-patch",
+  "version": "1.0.0",
+  "title": "مكتبة codex_apply_patch — مكتبة codex_apply_patch للغة APL للغة APL",
+  "description": "مكتبة codex_apply_patch للغة APL. كلمات عربية للغة APL تلف حزمة codex_apply_patch.",
+  "entry": "codex_apply_patch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "codex-apply-patch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "codex_apply_patch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-codex_apply_patch"
+}
